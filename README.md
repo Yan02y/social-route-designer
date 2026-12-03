@@ -73,6 +73,6 @@ git clone https://github.com/Yan02y/social-route-designer.git ~/.claude/skills/s
 - 不搬运帖子图文，产出必须是重新组织的结构化数据
 - 每条事实性信息必须两个独立信源，至少一个官方渠道
 
-## 📄 License
+## License
 
 MIT ©Yan02y
