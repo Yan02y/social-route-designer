@@ -25,7 +25,7 @@
 **方式一：通过 skills CLI 安装**
 
 ```bash
-npx skills add <你的用户名>/social-route-designer
+npx skills add Yan02y/social-route-designer
 ```
 
 **方式二：手动安装**
@@ -34,7 +34,7 @@ npx skills add <你的用户名>/social-route-designer
 
 ```bash
 # Claude Code
-git clone https://github.com/<你的用户名>/social-route-designer.git ~/.claude/skills/social-route-designer
+git clone https://github.com/Yan02y/social-route-designer.git ~/.claude/skills/social-route-designer
 
 # 其他 Agent（Codex / Cursor / OpenClaw 等）同理，放入对应 skills 目录
 ```
@@ -76,4 +76,4 @@ git clone https://github.com/<你的用户名>/social-route-designer.git ~/.clau
 
 ## 📄 License
 
-MIT © [你的名字]
+MIT ©Yan02y
